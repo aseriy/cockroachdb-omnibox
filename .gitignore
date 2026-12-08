@@ -9,3 +9,11 @@ visualize/omnibox-visualize
 visualize/ui/node_modules/
 visualize/ui/dist/
 
+
+/ryzen-certs/
+
+/ryzen-ca/
+ryzen.yml.bak
+
+# CockroachDB node certificates and private keys
+/ryzen-certs-*/
